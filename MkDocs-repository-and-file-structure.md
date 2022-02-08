@@ -1,4 +1,4 @@
-# MkDocs repository and file structure 
+
 
 > The following page describes the MkDocs workflow and the file structure of the NHS Practitioners Guide repository. 
 
