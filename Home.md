@@ -7,7 +7,13 @@
 
 The NHS Practitioners Guide was created using MkDocs with a custom theme. MkDocs is a static site generator geared towards building project documentation. [Click here](https://www.mkdocs.org/) for more information regarding MkDocs.
 
+## Installing and MkDocs
+
+MkDocs can be installed in any terminal-based python environment using pip. To install MkDocs (Version 1.2.3) using pip, run the following code:
+
+`pip install MkDocs`
+
 ## Related Pages
 * GitHub workflow
-* Installing and using MkDocs
+* MkDocs workflow
 * Making and publishing Changes
