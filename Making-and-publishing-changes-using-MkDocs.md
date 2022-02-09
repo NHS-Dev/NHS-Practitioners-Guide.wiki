@@ -1,6 +1,6 @@
 > The following page describes how to make and publish changes to the NHS Practitioners Guide using MkDocs. 
 
-> **Note:** Before making changes, ensure you have read and understand the [Github workflow]() for the repository, and ensure MkDocs has been properly installed. 
+> :warning: **Warning:**  Before making changes, ensure you have read and understand the [Github workflow]() for the repository, and ensure MkDocs has been properly installed. 
 
 ## 1) Navigate to the forked GitHub repository 
 
@@ -22,11 +22,11 @@ INFO     -  Documentation built in 0.52 seconds
 INFO     -  [09:35:09] Serving on http://127.0.0.1:8000/NHS-Practitioners-Guide/
 ```
 
-Put `http://127.0.0.1:8000/NHS-Practitioners-Guide/` into a web broswer to preview the current static site. This can be used 
+Put `http://127.0.0.1:8000/NHS-Practitioners-Guide/` into a web browser to preview the current static site. The static site is relocated each time a `.md` is saved.
 
-> :warning: **Warning:** `mkdocs serve` will not reload when changing custom theme components (`.html`, `.css`, etc). The terminal window must be restarted, and `mkdocs serve` must be re-ran when these compontents are changed
+> :warning: **Warning:** `mkdocs serve` will not reload when changing custom theme components (`.html`, `.css`, etc). The terminal window must be restarted, and `mkdocs serve` must be re-ran when these components are changed
 
-## Editing and creating `.md` content pages
+## 3) Editing and creating `.md` content pages
 
 ### Editing pages  
 
@@ -36,9 +36,26 @@ To edit a page, simply open the desired `.md` file and make the appropriate chan
 
 ### Creating new pages 
 
-New pages may be created by 
+New pages may be created by either copying one of the `.md` content templates into the `docs` directory, or by created a blank `.md` file within the same directory. Once a page is in the `docs` directory, it may be added to the `nav` setting within the configuration file, or linked within another `.md` page. This linking method is used within the `available-datasets.md`. For example, these two product pages are not included in the `nav` setting, but are linked using their relative pathways.
 
+```
+<li> <a href="./../products/DHPS/DHPS-3.1.0"> Deterministic Hydrologic Prediction System (DHPS) </a></li>
+<li> <a href="./../products/HRDLPS/HRDLPS-2.0"> High Resolution Deterministic Prediction System (HRDLPS) </a></li>
+```
+
+> **Note:** files are not required to be listed in the `nav` configuration setting, and instead may be linked from a page using its relative pathway.
 
 ### `.md` meta data
 
-Markdown files have a metadata section at the top of the page where the title of the page may be set, and where the template for each page is list
+Markdown files have a metadata section at the top of the page where the title of the page may be set, and where the template for each content page is set. Below is an example of a metadata section:
+
+```
+---
+title: DHPS
+template: content-template.html
+---
+```
+
+## 4) Publishing Changes
+
+MkDocs has a built-in function that is used to 
