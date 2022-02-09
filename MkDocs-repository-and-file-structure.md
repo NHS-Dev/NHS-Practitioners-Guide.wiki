@@ -10,9 +10,11 @@ The repository is organized into **two** branches, `gh-pages` and `main`. The `g
 
 The most basic requirements for an MkDocs page is the configuration file `mkdocs.yml` and a folder named `docs` that contains documentation source files. 
 
-### configuration file 
+### Configuration file 
 
-The configuration file (`mkdocs.yml`) contains the current configuration setting used for the guide, but there are a number of settings that are not used. Refer to the configuration documentation [here](https://www.mkdocs.org/user-guide/configuration/) for more information. The most important function of the configuration file is documentation layout using the `nav` setting, which is used to determine the format and layout of the global navigation for the site. Examples of both single and multi-page documentation are shown below. 
+> Refer to the configuration documentation [here](https://www.mkdocs.org/user-guide/configuration/) for more information
+
+The configuration file (`mkdocs.yml`) contains the current configuration setting used for the guide, but there are a number of settings that are not used. The most important function of the configuration file is documentation layout using the `nav` setting, which is used to determine the format and layout of the global navigation for the site. Examples of both single and multi-page documentation are shown below. 
 
 ```
 nav: 
