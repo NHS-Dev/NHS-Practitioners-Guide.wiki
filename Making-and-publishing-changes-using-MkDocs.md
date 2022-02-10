@@ -58,4 +58,5 @@ template: content-template.html
 
 ## 4) Publishing Changes
 
-MkDocs has a built-in function that is used to 
+MkDocs has a built-in function that is used to build and push code to the `gh-pages` branch. 
+
