@@ -15,5 +15,5 @@ MkDocs can be installed in any terminal-based python environment using pip. To i
 
 ## Related Pages
 * GitHub workflow
-* MkDocs workflow
+* [MkDocs repository and file structure](MkDocs repository and file structure)
 * Making and publishing Changes
