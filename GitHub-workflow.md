@@ -64,30 +64,30 @@ $ git push origin
 
 ## 5) Submit a pull request
 
-### To submit a pull request, use the **pull requests** tab on the official repository:
+**To submit a pull request, use the *pull requests* tab on the official repository:**
 
 ![Pull_req1](https://user-images.githubusercontent.com/74986777/154729758-eebbf139-6b60-4dab-b0c5-aa33a1538787.PNG)
 
-### and select **create new pull request**:
+**and select _create new pull request_:**
 
 ![Pull_req2](https://user-images.githubusercontent.com/74986777/154729857-db48d97a-c923-4ba0-9431-06e93ae28fe5.PNG)
 
-### To compare branches between forked repos, select *compare across forks*:
+**To compare branches between forked repos, select *compare across forks*:**
 
 ![Pull_req3](https://user-images.githubusercontent.com/74986777/154732902-f91908f0-61f6-466c-9c42-d8138cbc52d3.PNG)
 
-### Ensure you select the correct repository and branch when comparing forks. The official repository should be the `base repository` and the forked repository should be the `head repository`:
+**Ensure you select the correct repository and branch when comparing forks. The official repository should be the `base repository` and the forked repository should be the `head repository`:**
 
 > Note: In this example, the `main` branch from each repository are being compared. 
 
 ![Pull_req4](https://user-images.githubusercontent.com/74986777/154735020-08d83f84-e4de-46b8-9646-92ed64014175.PNG)
 ![Pull_req5](https://user-images.githubusercontent.com/74986777/154735032-f2111f28-839d-49fb-aeb7-8afd6f225e9c.PNG)
 
-### Next, the changes will be compared between each forked branch.
+**Next, the changes will be compared between each forked branch.**
 ![Pull_req6](https://user-images.githubusercontent.com/74986777/154739474-6184efb9-37f4-490a-954e-19f34ffaab03.PNG)
 
 
-### Finally, complete the pull request and create a message stating what changes were made.
+**Finally, complete the pull request and create a message stating what changes were made.**
 ![Pull_req7](https://user-images.githubusercontent.com/74986777/154739564-287bc10b-7b3c-4919-98bb-f93859c170f0.PNG)
 
 
