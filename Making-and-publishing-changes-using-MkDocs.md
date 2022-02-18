@@ -1,6 +1,6 @@
 > The following page describes how to make and publish changes to the NHS Practitioners Guide using MkDocs. 
 
-> :warning: **Warning:**  Before making changes, ensure you have read and understand the [Github workflow]() for the repository, and ensure MkDocs has been properly installed. 
+> :warning: **Warning:**  Before making changes, ensure you have read and understand the [Github workflow](https://github.com/NHS-Dev/NHS-Practitioners-Guide/wiki/GitHub-workflow) for the repository, and ensure MkDocs has been properly installed. 
 
 ## 1) Navigate to the forked GitHub repository 
 
@@ -22,7 +22,7 @@ INFO     -  Documentation built in 0.52 seconds
 INFO     -  [09:35:09] Serving on http://127.0.0.1:8000/NHS-Practitioners-Guide/
 ```
 
-Put `http://127.0.0.1:8000/NHS-Practitioners-Guide/` into a web browser to preview the current static site. The static site is relocated each time a `.md` is saved.
+Put `http://127.0.0.1:8000/NHS-Practitioners-Guide/` into a web browser to preview the current static site. The static site is reloaded each time a `.md` is saved.
 
 > :warning: **Warning:** `mkdocs serve` will not reload when changing custom theme components (`.html`, `.css`, etc). The terminal window must be restarted, and `mkdocs serve` must be re-ran when these components are changed
 
@@ -58,5 +58,17 @@ template: content-template.html
 
 ## 4) Publishing Changes
 
-MkDocs has a built-in function that is used to build and push code to the `gh-pages` branch. 
+MkDocs has a built-in function that is used to build and push code to the `gh-pages` branch, which is where the static webpage is maintained and hosted by GitHub pages. To publish changes to the `gh-pages', use the following command:
 
+```
+
+$ mkdocs gh-deploy
+
+INFO     -  Documentation built in 0.67 seconds
+INFO     -  Copying '/mnt/c/Users/DisherB/Documents/NHS-practitioners-guide/forked_guide/NHS-Practitioners-Guide/site'
+            to 'gh-pages' branch and pushing to GitHub.
+Username for 'https://github.com':
+
+```
+
+By default, the command will update the `gh-pages` branch on your forked repository. A pull request can be created to update the branch as needed.
