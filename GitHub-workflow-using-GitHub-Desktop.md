@@ -28,3 +28,29 @@ GitHub desktop will automatically set upstream and origin remotes. To do so, sel
 It is important to frequently keep your local repository up-to-date with updates from the official repository.
 
 The `Fetch` button within the app can be used to keep the repository up-to-date.
+
+## 4) Commit and push the changes to your forked repository.
+
+After making and saving your changes, they will appear in GitHub Desktop application. Add a summary and description describing what was changed, then commit the changes by selecting _commit to main_. 
+
+![gui_5](https://user-images.githubusercontent.com/74986777/155559561-1e2327a0-d3ad-4047-a890-0051bb90b61c.PNG)
+
+After committing the changes, push them to `origin`. 
+
+![gui_6](https://user-images.githubusercontent.com/74986777/155566920-46324711-baf9-4bc3-b2ed-5fa572a1cfbb.PNG)
+
+## 5) Submit a pull request
+
+In the desktop app, navigate to _Branch > Create pull request_
+
+> Note: In the desktop application, the `head repository` and `base repository` are automatically populated. Ensure this information is correct before proceeding. 
+
+
+![gui_8](https://user-images.githubusercontent.com/74986777/156023366-391dee5f-fee5-4294-9ea2-d1e9e0ab9bc6.PNG)
+
+**Next, the changes will be compared between each forked branch.**
+![Pull_req6](https://user-images.githubusercontent.com/74986777/154739474-6184efb9-37f4-490a-954e-19f34ffaab03.PNG)
+
+**Finally, complete the pull request and create a message stating what changes were made.**
+![Pull_req7](https://user-images.githubusercontent.com/74986777/154739564-287bc10b-7b3c-4919-98bb-f93859c170f0.PNG)
+
